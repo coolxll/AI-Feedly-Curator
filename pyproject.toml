@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "AI-Feedly-Curator: AI-driven RSS analyzer and TUI"
 readme = "README.md"
 authors = [
-    { name = "coolxll", email = "coolxll@gmail.com" }
+    { name = "coolxll", email = "12859926+coolxll@users.noreply.github.com" }
 ]
 requires-python = ">=3.13"
 dependencies = [
