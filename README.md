@@ -1,5 +1,7 @@
 # AI-Feedly-Curator
 
+> **Archived (2026-12-30)**：本项目已由重构后的垂直 AI 情报与决策平台 [`curator-platform`](https://github.com/coolxll/curator-platform)（commit `08da00d`，彻底去 Feedly 化、单机自包含 RSS/GitHub Releases/HF Papers/X Watch 四类 AI 信号源、`ai-evidence-v1` 研发工程本体与周报导出工作流）全面取代。本仓库仅作历史归档保留，不再维护。
+
 AI 驱动的 RSS 文章分析器，自动从 Feedly 获取未读文章，使用 LLM 进行内容分析评分，并生成总体摘要报告。
 
 ## 功能特性
